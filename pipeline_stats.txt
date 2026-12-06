@@ -1,26 +1,26 @@
 ============================================================
 METRO ATLANTA WEATHER PIPELINE — DAILY STATS
-Generated: 2026-12-05 07:00:16
+Generated: 2026-12-06 07:00:14
 ============================================================
 
 EXTINCT STATIONS  (>=30 consecutive days without new data)
 ------------------------------------------------------------
-  Cumulative total extinct:      1,519  /  2,119 stations
-  New extinct today:           +     0
-  Currently active:                600
+  Cumulative total extinct:      1,520  /  2,119 stations
+  New extinct today:           +     1
+  Currently active:                599
 
   Source    Extinct    Total   New today
   --------  -------  -------  ----------
   WU          1,476    1,476          +0
-  AWN            41      620          +0
+  AWN            42      620          +1
   GDOT            2       17          +0
   UGA             0        6          +0
 
 AVERAGE YEARS OF DATA PER STATION
 ------------------------------------------------------------
   WU          3.15 yrs / station   (0 active / 1,476 total)
-  AWN         2.82 yrs / station   (579 active / 620 total)
+  AWN         2.83 yrs / station   (578 active / 620 total)
   GDOT       10.46 yrs / station   (15 active / 17 total)
-  UGA        22.82 yrs / station   (6 active / 6 total)
+  UGA        22.83 yrs / station   (6 active / 6 total)
 
 ============================================================
