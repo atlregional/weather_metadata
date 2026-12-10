@@ -1,6 +1,6 @@
 ============================================================
 METRO ATLANTA WEATHER PIPELINE — DAILY STATS
-Generated: 2026-12-09 07:00:13
+Generated: 2026-12-10 07:00:14
 ============================================================
 
 EXTINCT STATIONS  (>=30 consecutive days without new data)
@@ -21,6 +21,6 @@ AVERAGE YEARS OF DATA PER STATION
   WU          3.15 yrs / station   (0 active / 1,476 total)
   AWN         2.83 yrs / station   (578 active / 620 total)
   GDOT       10.47 yrs / station   (15 active / 17 total)
-  UGA        22.83 yrs / station   (6 active / 6 total)
+  UGA        22.84 yrs / station   (6 active / 6 total)
 
 ============================================================
